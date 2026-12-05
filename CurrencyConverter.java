@@ -35,7 +35,7 @@ public class CurrencyConverter {
 			
 		}
 		
-		if(code==2) {
+		else if (code == 2) {
 			euro= amt*0.88;
 			System.out.println("Your "+ amt +" Dollar is "+ f.format(euro) + " Euro");
 			
@@ -50,7 +50,7 @@ public class CurrencyConverter {
 		}
 		
 		
-		if(code==3) {
+		else if (code == 3) {
 			euro=amt*1.18;
 			System.out.println("Your "+ amt +" Pound is "+ f.format(euro) + " Euro");
 			
@@ -63,7 +63,7 @@ public class CurrencyConverter {
 		}
 		
 		
-		if(code==4) {
+		else if (code == 4) {
 			euro=amt*0.012;
 			System.out.println("Your "+ amt +" Rupees is "+ f.format(euro) + " Euro");
 			
